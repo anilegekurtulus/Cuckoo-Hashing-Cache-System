@@ -1,4 +1,4 @@
-# Student 3 - Cuckoo Hashing Cache System
+# Anıl Ege KURTULUŞ - Cuckoo Hashing Cache System
 
 **Course:** Algorithm Analysis  
 **Topic:** Hash Tables and Collision Resolution  
